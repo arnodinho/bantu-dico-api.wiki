@@ -7,3 +7,5 @@ provide api for French - Lingala - Sango dictionary
 * Docker
 * MySql
 * PhpUnit
+* phpcs-fixer
+* githook
